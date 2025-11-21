@@ -1,0 +1,2 @@
+Patient,Age,Symptoms,Pred_LogisticRegression,Pred_RandomForest,Pred_SVC,FinalPrediction
+sathvik,19,"chest_pain, cough, difficulty_breathing",Pneumonia,Pneumonia,Pneumonia,Pneumonia
